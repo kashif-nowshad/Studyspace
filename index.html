@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StudySpace - Student Notes</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">StudySpace 📚</div>
+        <div class="tagline">Learn • Organize • Grow</div>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <h1>Your Learning Space ✨</h1>
+            <p>All your study notes in one place.</p>
+        </section>
+
+        <section class="stats">
+            <div class="stat-card">
+                <h2 id="totalNotes">0</h2>
+                <p>Total Notes</p>
+            </div>
+
+            <div class="stat-card">
+                <h2 id="totalSubjects">0</h2>
+                <p>Subjects</p>
+            </div>
+        </section>
+
+        <section class="notes-section">
+
+            <div class="section-heading">
+                <h2>My Notes 📝</h2>
+                <button id="addNoteButton">+ Add Note</button>
+            </div>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="🔍 Search your notes..."
+            >
+
+            <div class="filters">
+                <button class="filter active" data-subject="All">All</button>
+                <button class="filter" data-subject="History">History</button>
+                <button class="filter" data-subject="Science">Science</button>
+                <button class="filter" data-subject="English">English</button>
+                <button class="filter" data-subject="Computer">Computer</button>
+            </div>
+
+            <div id="notesContainer" class="notes-grid">
+                <!-- Notes will appear here -->
+            </div>
+
+        </section>
+
+    </main>
+
+    <div id="noteModal" class="modal">
+
+        <div class="modal-content">
+
+            <h2>Add New Note ✍️</h2>
+
+            <input
+                type="text"
+                id="noteTitle"
+                placeholder="Enter note title"
+            >
+
+            <select id="noteSubject">
+                <option value="History">History</option>
+                <option value="Science">Science</option>
+                <option value="English">English</option>
+                <option value="Computer">Computer</option>
+            </select>
+
+            <textarea
+                id="noteContent"
+                placeholder="Write your notes here..."
+                rows="6"
+            ></textarea>
+
+            <div class="modal-buttons">
+                <button id="saveNoteButton">Save Note</button>
+                <button id="closeModalButton" class="cancel">Cancel</button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Made with ❤️ for students | StudySpace © 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
